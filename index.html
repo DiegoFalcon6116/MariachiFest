@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mariachi Fest | Más que música, creamos emociones imborrables</title>
+  <meta name="description" content="Mariachi Fest en Tocache, San Martín. Servicios profesionales de mariachis para cumpleaños, serenatas y celebraciones especiales con repertorio versátil y dedicatorias personalizadas." />
+
+  <!-- Google Fonts según Brand Book (Cormorant Garamond, League Spartan, Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700&family=League+Spartan:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome para iconografía elegante -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Configuración personalizada de Tailwind con la Paleta Cromática Oficial -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cobalt: {
+              DEFAULT: '#0047AB',
+              dark: '#00327A',
+              light: '#1B62C6',
+              soft: '#EBF2FC'
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              dark: '#B59224',
+              light: '#E7C860',
+              soft: '#FBF7E9'
+            },
+            passion: {
+              DEFAULT: '#DC143C',
+              dark: '#B01030',
+              soft: '#FCE8EC'
+            },
+            mexican: {
+              DEFAULT: '#E4007C',
+              soft: '#FDE6F2'
+            },
+            slatebrand: {
+              DEFAULT: '#708090',
+              dark: '#4A5568',
+              light: '#F4F6F9'
+            }
+          },
+          fontFamily: {
+            serifbrand: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            displaybrand: ['"League Spartan"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif']
+          },
+          boxShadow: {
+            'gold-glow': '0 10px 30px -5px rgba(212, 175, 55, 0.35)',
+            'cobalt-card': '0 20px 40px -15px rgba(0, 71, 171, 0.15)'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-gold selection:text-cobalt-dark overflow-x-hidden">
+
+  <!-- ==================== BARRA DE NAVEGACIÓN ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-cobalt-dark/95 backdrop-blur-md border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Imagotipo Oficial (Versión Negativa para fondo oscuro, respetando área de protección y ancho >= 150px) -->
+        <a href="#inicio" class="flex items-center gap-3 py-2 px-1 rounded-xl focus:outline-none group min-w-[165px]" aria-label="Inicio Mariachi Fest">
+          <!-- Isotipo SVG vectorial inspirado en el monograma MF + guitarra + trompeta + rombo inferior -->
+          <svg class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Guitarra superior -->
+            <path d="M55 10H65V25C68 27 69 31 67 35C71 39 71 47 65 50H55C49 47 49 39 53 35C51 31 52 27 55 25V10Z" fill="#D4AF37"/>
+            <circle cx="60" cy="39" r="3.5" fill="#00327A"/>
+            <!-- Trompeta + Monograma entrelazado -->
+            <path d="M16 56H38V64H16V56Z" fill="#FFFFFF"/>
+            <path d="M13 52H17V68H13V52Z" fill="#FFFFFF"/>
+            <path d="M38 35C38 27 48 27 51 34L60 52L69 34C72 27 82 27 82 35V84L75 91V43L60 70L45 43V91L38 84V35Z" fill="#FFFFFF"/>
+            <path d="M31 60C31 74 42 82 58 82H62C78 82 89 74 89 60C89 48 80 43 72 46L74 52C79 50 82 54 82 60C82 69 74 75 61 75H59C46 75 38 69 38 60C38 54 41 50 46 52L48 46C40 43 31 48 31 60Z" fill="#D4AF37"/>
+            <!-- Campana de trompeta derecha -->
+            <path d="M82 56C93 56 102 51 107 44H111V76H107C102 69 93 64 82 64V56Z" fill="#D4AF37"/>
+            <!-- Rombo inferior (Unidad de medida X del Brand Book) -->
+            <rect x="60" y="92" width="10" height="10" transform="rotate(45 60 92)" fill="#D4AF37"/>
+          </svg>
+          <div class="leading-none">
+            <span class="block font-serifbrand font-bold text-xl sm:text-2xl tracking-wider text-white">MARIACHI</span>
+            <span class="block font-displaybrand font-bold text-sm sm:text-base tracking-[0.28em] text-gold mt-0.5">FEST</span>
+          </div>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/90">
+          <a href="#experiencia" data-section="experiencia" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Nuestra Esencia</a>
+          <a href="#paquetes" data-section="paquetes" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Paquetes y Tarifas</a>
+          <a href="#repertorio" data-section="repertorio" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Repertorio</a>
+          <a href="#proceso" data-section="proceso" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Cómo Reservar</a>
+          <a href="#cotizador" data-section="cotizador" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Cotizador Rápido</a>
+        </nav>
+
+        <!-- Botón CTA Header + Menú Móvil -->
+        <div class="flex items-center gap-3">
+          <a href="#cotizador" class="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-bold text-sm px-5 py-3 rounded-full shadow-gold-glow transition-all transform hover:-translate-y-0.5">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Reservar Fecha</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-3 rounded-xl text-white hover:bg-white/10 focus:outline-none" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cobalt-dark border-t border-gold/20 px-4 pt-3 pb-6 space-y-2">
+      <a href="#experiencia" data-section="experiencia" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Nuestra Esencia</a>
+      <a href="#paquetes" data-section="paquetes" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Paquetes y Tarifas</a>
+      <a href="#repertorio" data-section="repertorio" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Repertorio Versátil</a>
+      <a href="#proceso" data-section="proceso" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Cómo Reservar</a>
+      <a href="#cotizador" class="mobile-link block px-4 py-3 rounded-xl bg-gold text-cobalt-dark font-displaybrand font-bold text-center mt-3">
+        <i class="fa-brands fa-whatsapp mr-1.5"></i> Cotizar por WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO / PORTADA PRINCIPAL ==================== -->
+  <section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-gradient-to-br from-cobalt-dark via-cobalt to-[#002863] text-white overflow-hidden">
+    <!-- Elementos decorativos sutiles -->
+    <div class="absolute inset-0 opacity-15 pointer-events-none">
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold blur-3xl"></div>
+      <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-passion blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Columna de Copy Principal -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-gold/40 text-gold-light text-xs sm:text-sm font-displaybrand uppercase tracking-widest">
+            <i class="fa-solid fa-location-dot text-gold"></i>
+            <span>Tocache, San Martín • Servicio Formal y Puntual</span>
+          </div>
+
+          <h1 class="font-serifbrand font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.1] text-white">
+            “Más que música, creamos <span class="text-gold italic">emociones imborrables</span>”
+          </h1>
+
+          <p class="text-base sm:text-lg text-white/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+            Transformamos cumpleaños, serenatas y celebraciones especiales en Tocache en recuerdos eternos. Unimos excelencia vocal e instrumental, trajes impecables, repertorio versátil (rancheras y cumbia) y dedicatorias personalizadas que llegan directo al corazón.
+          </p>
+
+          <!-- Botones de Acción -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#cotizador" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-bold text-base px-8 py-4 rounded-full shadow-gold-glow transition-all transform hover:-translate-y-0.5">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              <span>Cotizar Mi Sorpresa Ahora</span>
+            </a>
+            <a href="#paquetes" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-displaybrand font-semibold text-base px-7 py-4 rounded-full transition-all">
+              <span>Ver Paquetes desde S/. 240</span>
+              <i class="fa-solid fa-arrow-down text-sm text-gold"></i>
+            </a>
+          </div>
+
+          <!-- Indicadores de Confianza basados en investigación local -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl mx-auto lg:mx-0">
+            <div>
+              <p class="font-displaybrand font-extrabold text-2xl sm:text-3xl text-gold">100%</p>
+              <p class="text-xs sm:text-sm text-white/80">Puntualidad estricta y contrato claro</p>
+            </div>
+            <div>
+              <p class="font-displaybrand font-extrabold text-2xl sm:text-3xl text-gold">4 Músicos</p>
+              <p class="text-xs sm:text-sm text-white/80">Traje de gala y sonido calibrado</p>
+            </div>
+            <div>
+              <p class="font-displaybrand font-extrabold text-2xl sm:text-3xl text-gold">&lt; 5 min</p>
+              <p class="text-xs sm:text-sm text-white/80">Atención ágil por WhatsApp Business</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Visual con Fotografía Cálida y Tarjeta de Promesa -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-gold/40 bg-cobalt-dark">
+            <img 
+              src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" 
+              onerror="this.onerror=null;this.src='https://placehold.co/800x950/00327A/D4AF37?text=Mariachi+Fest+Tocache';"
+              alt="Presentación musical emotiva en celebración familiar" 
+              class="w-full h-[400px] sm:h-[460px] object-cover object-center opacity-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-cobalt-dark via-cobalt-dark/40 to-transparent"></div>
+            
+            <!-- Tarjeta Flotante sobre imagen -->
+            <div class="absolute bottom-5 inset-x-5 bg-white/95 backdrop-blur-md text-slate-800 p-5 rounded-2xl shadow-xl border border-gold/40">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-cobalt text-gold flex items-center justify-center shrink-0 text-lg">
+                  <i class="fa-solid fa-heart"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-displaybrand font-bold uppercase tracking-wider text-passion">Especialistas en Cumpleaños y Serenatas</span>
+                  <h2 class="font-serifbrand font-bold text-xl text-cobalt-dark leading-tight mt-0.5">
+                    Protocolo de Dedicatoria Personalizada
+                  </h2>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                    Te ayudamos a redactar el mensaje ideal y lo declamamos en vivo antes de su canción favorita.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROPUESTA DE VALOR / POR QUÉ ELEGIRNOS ==================== -->
+  <section id="experiencia" class="py-20 bg-slatebrand-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Encabezado de sección -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-displaybrand font-bold text-sm uppercase tracking-[0.2em] text-cobalt">Nuestra Esencia de Marca</span>
+        <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl lg:text-5xl text-cobalt-dark mt-2">
+          Conectar corazones y convertir momentos ordinarios en recuerdos eternos
+        </h2>
+        <p class="text-slate-600 mt-4 text-base sm:text-lg">
+          Sabemos que cuando organizas una sorpresa en Tocache quieres cero estrés y máxima emoción. Por eso cuidamos cada detalle artístico y operativo.
+        </p>
+      </div>
+
+      <!-- 4 Pilares Diferenciadores -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Pilar 1 -->
+        <div class="bg-white rounded-3xl p-7 shadow-cobalt-card border border-slate-100 hover:border-gold transition-all group">
+          <div class="w-14 h-14 rounded-2xl bg-cobalt-soft text-cobalt group-hover:bg-cobalt group-hover:text-gold transition-colors flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-microphone-lines"></i>
+          </div>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Excelencia Vocal e Instrumental</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Afinación impecable, ensayos semanales constantes y equipo de sonido calibrado para que cada nota conmueva sin acoples ni improvisaciones.
+          </p>
+        </div>
+
+        <!-- Pilar 2 -->
+        <div class="bg-white rounded-3xl p-7 shadow-cobalt-card border border-slate-100 hover:border-gold transition-all group">
+          <div class="w-14 h-14 rounded-2xl bg-gold-soft text-gold-dark group-hover:bg-gold group-hover:text-cobalt-dark transition-colors flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Dedicatorias de Impacto Emocional</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            No solo tocamos canciones: co-creamos contigo una dedicatoria personalizada para honrar a mamá, tu pareja o familia frente a todos los invitados.
+          </p>
+        </div>
+
+        <!-- Pilar 3 -->
+        <div class="bg-white rounded-3xl p-7 shadow-cobalt-card border border-slate-100 hover:border-gold transition-all group">
+          <div class="w-14 h-14 rounded-2xl bg-passion-soft text-passion group-hover:bg-passion group-hover:text-white transition-colors flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-music"></i>
+          </div>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Repertorio Variado y Festivo</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Combinamos la fuerza de la ranchera tradicional con baladas románticas y la alegría de la cumbia peruana para encender la fiesta en familia.
+          </p>
+        </div>
+
+        <!-- Pilar 4 -->
+        <div class="bg-white rounded-3xl p-7 shadow-cobalt-card border border-slate-100 hover:border-gold transition-all group">
+          <div class="w-14 h-14 rounded-2xl bg-mexican-soft text-mexican group-hover:bg-mexican group-hover:text-white transition-colors flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Formalidad, Trajes y Plan Lluvia</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            4 músicos con traje de gala limpio y planchado, puntualidad estricta, confirmación escrita y protocolo de resguardo ante lluvias en Tocache.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Historia / Relato de Marca -->
+      <div class="mt-14 bg-white rounded-3xl p-8 sm:p-10 lg:p-12 shadow-cobalt-card border border-gold/30 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-cobalt-soft text-cobalt font-displaybrand font-bold text-xs uppercase tracking-wider">
+            Nuestra Historia en Tocache
+          </span>
+          <h3 class="font-serifbrand font-bold text-2xl sm:text-3xl text-cobalt-dark">
+            Nacimos para que regalar una serenata sea sinónimo de tranquilidad y prestigio
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            En Tocache, demostrar cariño a quienes más queremos es una tradición que se vive con intensidad. Impulsados por jóvenes músicos y administradores tocachinos, creamos <strong>Mariachi Fest</strong> para eliminar el temor a tardanzas, repertorios rígidos o presentaciones descuidadas. Queremos ver los ojos iluminados de una madre en su cumpleaños, la sonrisa de sorpresa de tu pareja y el abrazo agradecido de toda tu familia.
+          </p>
+        </div>
+        <div class="lg:col-span-4 bg-cobalt text-white rounded-2xl p-6 space-y-4">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-clock text-gold text-xl"></i>
+            <div>
+              <p class="font-displaybrand font-bold text-sm uppercase tracking-wider text-gold">Turnos Flexibles</p>
+              <p class="text-xs text-white/90">Mañanas (amaneceres), tardes y noches</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-bolt text-gold text-xl"></i>
+            <div>
+              <p class="font-displaybrand font-bold text-sm uppercase tracking-wider text-gold">Reservas de Última Hora</p>
+              <p class="text-xs text-white/90">Coordinación ágil incluso con 1 a 5 días de anticipación</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-wallet text-gold text-xl"></i>
+            <div>
+              <p class="font-displaybrand font-bold text-sm uppercase tracking-wider text-gold">Tarifas Transparentes</p>
+              <p class="text-xs text-white/90">Sin cobros ocultos. Reserva con 50% vía Yape, BCP o efectivo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== PAQUETES Y TARIFAS OFICIALES ==================== -->
+  <section id="paquetes" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-displaybrand font-bold text-sm uppercase tracking-[0.2em] text-passion">Tarifas Claras y Sin Sorpresas</span>
+        <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl lg:text-5xl text-cobalt-dark mt-2">
+          Elige el Show Ideal para tu Celebración
+        </h2>
+        <p class="text-slate-600 mt-4 text-base sm:text-lg">
+          Todos nuestros paquetes incluyen agrupación completa de 4 músicos uniformados, sonido calibrado y cobertura en la zona urbana de Tocache.
+        </p>
+      </div>
+
+      <!-- Grid de 3 Paquetes -->
+      <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- PAQUETE 1: SHOW ESENCIAL -->
+        <div class="rounded-3xl border border-slate-200 bg-white p-8 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slatebrand-dark font-displaybrand font-bold text-xs uppercase tracking-wider">
+                Saludo Puntual
+              </span>
+              <span class="text-sm font-semibold text-cobalt flex items-center gap-1.5">
+                <i class="fa-regular fa-clock"></i> 20 minutos
+              </span>
+            </div>
+            <h3 class="font-serifbrand font-bold text-3xl text-cobalt-dark">Show Esencial</h3>
+            <p class="text-sm text-slate-500 mt-1">Un saludo musical breve, puntual y elegante.</p>
+            
+            <div class="my-6 pb-6 border-b border-slate-100">
+              <div class="flex items-baseline gap-1">
+                <span class="text-lg font-bold text-slate-500">S/.</span>
+                <span class="font-displaybrand font-extrabold text-5xl text-cobalt-dark">240</span>
+                <span class="text-sm text-slate-500">.00</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">Reserva con S/. 120.00 (50% de adelanto)</p>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-slate-700">
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-cobalt mt-0.5"></i>
+                <span><strong>20 minutos</strong> de presentación musical en vivo.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-cobalt mt-0.5"></i>
+                <span><strong>4 músicos</strong> con traje formal impecable.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-cobalt mt-0.5"></i>
+                <span>Repertorio tradicional de rancheras clásicas.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-cobalt mt-0.5"></i>
+                <span>Equipo de sonido calibrado y puntualidad estricta en Tocache urbano.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-400">
+                <i class="fa-solid fa-circle-xmark mt-0.5"></i>
+                <span>Modalidad breve sin dedicatoria guiada ni bloque extendido de cumbia.</span>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" onclick="selectPackage('Show Esencial (S/. 240.00 - 20 min)')" class="mt-8 w-full py-3.5 px-6 rounded-2xl border-2 border-cobalt text-cobalt hover:bg-cobalt hover:text-white font-displaybrand font-bold text-sm uppercase tracking-wider transition-colors">
+            Seleccionar Show Esencial
+          </button>
+        </div>
+
+        <!-- PAQUETE 2: SHOW EMOCIÓN COMPLETA (DESTACADO / ANCLA PSICOLÓGICA) -->
+        <div class="relative rounded-3xl bg-gradient-to-b from-cobalt-dark to-cobalt text-white p-8 sm:p-9 flex flex-col justify-between shadow-2xl ring-4 ring-gold lg:-translate-y-3">
+          <!-- Badge Más Elegido -->
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gold text-cobalt-dark font-displaybrand font-extrabold text-xs uppercase tracking-widest px-5 py-1.5 rounded-full shadow-lg whitespace-nowrap">
+            <i class="fa-solid fa-star mr-1"></i> El Más Elegido en Tocache
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 mt-1">
+              <span class="px-3 py-1 rounded-full bg-white/15 text-gold-light font-displaybrand font-bold text-xs uppercase tracking-wider">
+                Emoción + Fiesta
+              </span>
+              <span class="text-sm font-semibold text-gold flex items-center gap-1.5">
+                <i class="fa-regular fa-clock"></i> 1 hora completa
+              </span>
+            </div>
+            <h3 class="font-serifbrand font-bold text-3xl text-white">Show Emoción Completa</h3>
+            <p class="text-sm text-white/80 mt-1">El triple de tiempo, dedicatoria personalizada y fiesta.</p>
+            
+            <div class="my-6 pb-6 border-b border-white/15">
+              <div class="flex items-baseline gap-1">
+                <span class="text-lg font-bold text-gold">S/.</span>
+                <span class="font-displaybrand font-extrabold text-5xl text-white">300</span>
+                <span class="text-sm text-white/80">.00</span>
+              </div>
+              <p class="text-xs text-gold-light mt-1">Reserva con S/. 150.00 (50% de adelanto)</p>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-white/95">
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
+                <span><strong>1 hora completa</strong> de show en vivo (3x más tiempo que el Esencial).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
+                <span><strong>Protocolo de Dedicatoria Personalizada</strong> con asesoría previa por WhatsApp.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
+                <span><strong>Repertorio versátil a elección:</strong> rancheras clásicas + cumbia y ritmos populares para bailar.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
+                <span>Agrupación completa de 4 músicos de gala y excelencia vocal.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
+                <span>Puntualidad garantizada y confirmación formal por escrito.</span>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" onclick="selectPackage('Show Emoción Completa (S/. 300.00 - 1 hora)')" class="mt-8 w-full py-4 px-6 rounded-2xl bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-extrabold text-sm uppercase tracking-wider shadow-gold-glow transition-all transform hover:-translate-y-0.5">
+            Reservar Emoción Completa
+          </button>
+        </div>
+
+        <!-- PAQUETE 3: SHOW GALA & RECUERDO TOTAL -->
+        <div class="rounded-3xl border-2 border-gold/50 bg-gold-soft/30 p-8 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-passion/10 text-passion font-displaybrand font-bold text-xs uppercase tracking-wider">
+                Experiencia VIP
+              </span>
+              <span class="text-sm font-semibold text-cobalt flex items-center gap-1.5">
+                <i class="fa-regular fa-clock"></i> 1 h 45 min
+              </span>
+            </div>
+            <h3 class="font-serifbrand font-bold text-3xl text-cobalt-dark">Show Gala &amp; Recuerdo Total</h3>
+            <p class="text-sm text-slate-600 mt-1">Para celebraciones inolvidables a lo grande.</p>
+            
+            <div class="my-6 pb-6 border-b border-gold/30">
+              <div class="flex items-baseline gap-1">
+                <span class="text-lg font-bold text-gold-dark">S/.</span>
+                <span class="font-displaybrand font-extrabold text-5xl text-cobalt-dark">480</span>
+                <span class="text-sm text-slate-600">.00</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-1">Reserva con S/. 240.00 (50% de adelanto)</p>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-slate-700">
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-passion mt-0.5"></i>
+                <span><strong>1 hora y 45 minutos</strong> divididos en 2 bloques (serenata emotiva + fiesta bailable).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-passion mt-0.5"></i>
+                <span><strong>Canción especial ensayada a pedido</strong> + dedicatoria emotiva narrada en vivo.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-passion mt-0.5"></i>
+                <span><strong>Video vertical tipo Reel</strong> de recuerdo del momento de la sorpresa y dedicatoria.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-passion mt-0.5"></i>
+                <span><strong>Detalle físico de cortesía</strong> (arreglo floral o detalle conmemorativo en alianza local).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-passion mt-0.5"></i>
+                <span>Todo lo incluido en el Show Emoción Completa.</span>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" onclick="selectPackage('Show Gala & Recuerdo Total (S/. 480.00 - 1h 45m)')" class="mt-8 w-full py-3.5 px-6 rounded-2xl bg-cobalt hover:bg-cobalt-dark text-white font-displaybrand font-bold text-sm uppercase tracking-wider transition-colors">
+            Seleccionar Experiencia VIP
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REPERTORIO VERSÁTIL INTERACTIVO ==================== -->
+  <section id="repertorio" class="py-20 bg-cobalt-dark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="font-displaybrand font-bold text-sm uppercase tracking-[0.2em] text-gold">Versatilidad Musical</span>
+        <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-2">
+          De la Ranchera que Llega al Alma a la Cumbia que Arma la Fiesta
+        </h2>
+        <p class="text-white/80 mt-4 text-base">
+          El 50% de nuestros clientes en Tocache elige combinar géneros. Filtra nuestro repertorio destacado y arma la selección perfecta para tu homenajeado:
+        </p>
+      </div>
+
+      <!-- Filtros Interactivos de Género -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
+        <button type="button" data-filter="all" class="rep-filter-btn active px-5 py-2.5 rounded-full font-displaybrand font-bold text-sm bg-gold text-cobalt-dark transition-all">
+          Todo el Repertorio
+        </button>
+        <button type="button" data-filter="cumpleanos" class="rep-filter-btn px-5 py-2.5 rounded-full font-displaybrand font-bold text-sm bg-white/10 text-white hover:bg-white/20 transition-all">
+          Cumpleaños y Familia
+        </button>
+        <button type="button" data-filter="rancheras" class="rep-filter-btn px-5 py-2.5 rounded-full font-displaybrand font-bold text-sm bg-white/10 text-white hover:bg-white/20 transition-all">
+          Rancheras y Serenatas
+        </button>
+        <button type="button" data-filter="cumbia" class="rep-filter-btn px-5 py-2.5 rounded-full font-displaybrand font-bold text-sm bg-white/10 text-white hover:bg-white/20 transition-all">
+          Cumbia y Ritmos Festivos
+        </button>
+      </div>
+
+      <!-- Grid de Canciones -->
+      <div id="repertorio-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Se puebla dinámicamente desde JS para permitir selección directa hacia el cotizador -->
+      </div>
+
+      <div class="mt-10 text-center">
+        <p class="text-sm text-white/75">
+          ¿Buscas una canción especial que no ves aquí? En el <strong class="text-gold">Show Gala &amp; Recuerdo Total</strong> ensayamos su tema favorito a pedido.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== PROCESO DE RESERVA EN 4 PASOS ==================== -->
+  <section id="proceso" class="py-20 bg-slatebrand-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-displaybrand font-bold text-sm uppercase tracking-[0.2em] text-cobalt">Sin Estrés ni Contratiempos</span>
+        <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl lg:text-5xl text-cobalt-dark mt-2">
+          Reserva tu Serenata en 4 Pasos Simples
+        </h2>
+        <p class="text-slate-600 mt-4 text-base">
+          Diseñado para quienes organizan sorpresas con pocos días de anticipación y necesitan seguridad total.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Paso 1 -->
+        <div class="bg-white rounded-3xl p-7 relative shadow-cobalt-card border border-slate-100">
+          <span class="w-10 h-10 rounded-full bg-cobalt text-gold font-displaybrand font-extrabold flex items-center justify-center text-lg mb-5">1</span>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Consulta Disponibilidad</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Escríbenos por WhatsApp Business o llámanos indicándonos la fecha, horario (mañana, tarde o noche) y dirección en Tocache.
+          </p>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="bg-white rounded-3xl p-7 relative shadow-cobalt-card border border-slate-100">
+          <span class="w-10 h-10 rounded-full bg-cobalt text-gold font-displaybrand font-extrabold flex items-center justify-center text-lg mb-5">2</span>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Co-creamos la Dedicatoria</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Te asesoramos para combinar rancheras y cumbia, y pulimos juntos el mensaje emotivo que dedicaremos al homenajeado.
+          </p>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="bg-white rounded-3xl p-7 relative shadow-cobalt-card border border-slate-100">
+          <span class="w-10 h-10 rounded-full bg-cobalt text-gold font-displaybrand font-extrabold flex items-center justify-center text-lg mb-5">3</span>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Adelanto del 50%</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Asegura tu cupo en agenda de forma rápida y segura mediante <strong>Yape</strong>, transferencia <strong>BCP</strong> o efectivo.
+          </p>
+        </div>
+
+        <!-- Paso 4 -->
+        <div class="bg-white rounded-3xl p-7 relative shadow-cobalt-card border border-slate-100">
+          <span class="w-10 h-10 rounded-full bg-gold text-cobalt-dark font-displaybrand font-extrabold flex items-center justify-center text-lg mb-5">4</span>
+          <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Confirmación Escrita y Show</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Recibes tu confirmación formal por escrito con todos los detalles. Llegamos puntuales para crear un recuerdo imborrable.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== COTIZADOR INTELIGENTE Y ASISTENTE DE DEDICATORIA ==================== -->
+  <section id="cotizador" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-gradient-to-br from-cobalt-dark via-cobalt to-[#002B6B] rounded-3xl p-6 sm:p-10 lg:p-12 text-white shadow-2xl border border-gold/30">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          
+          <!-- Formulario de Cotización Rápida -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/20 text-gold font-displaybrand font-bold text-xs uppercase tracking-wider">
+                <i class="fa-brands fa-whatsapp"></i> Cotización Instantánea
+              </span>
+              <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl text-white mt-2">
+                Prepara tu Sorpresa en Segundos
+              </h2>
+              <p class="text-sm sm:text-base text-white/80 mt-1">
+                Completa los datos de tu celebración y genera al instante tu mensaje listo para WhatsApp Business o cópialo para enviarlo.
+              </p>
+            </div>
+
+            <form id="quote-form" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="clientName" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Tu Nombre</label>
+                  <input type="text" id="clientName" placeholder="Ej. Nayeli Castillo" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder-white/50 focus:outline-none focus:border-gold" />
+                </div>
+                <div>
+                  <label for="honoreeName" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">¿A quién vamos a sorprender?</label>
+                  <input type="text" id="honoreeName" placeholder="Ej. Mi mamá Rosa / Mi pareja" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder-white/50 focus:outline-none focus:border-gold" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="eventType" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Tipo de Celebración</label>
+                  <select id="eventType" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
+                    <option value="Cumpleaños Sorpresa">Cumpleaños Sorpresa</option>
+                    <option value="Serenata Romántica">Serenata Romántica</option>
+                    <option value="Aniversario Familiar">Aniversario Familiar</option>
+                    <option value="Día de la Madre / Padre">Día de la Madre / Padre</option>
+                    <option value="Evento Corporativo / Reunión">Evento Corporativo / Reunión</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="packageSelect" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Paquete Elegido</label>
+                  <select id="packageSelect" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
+                    <option value="Show Emoción Completa (S/. 300.00 - 1 hora)" selected>⭐ Show Emoción Completa (S/. 300.00 - 1h)</option>
+                    <option value="Show Esencial (S/. 240.00 - 20 min)">Show Esencial (S/. 240.00 - 20 min)</option>
+                    <option value="Show Gala & Recuerdo Total (S/. 480.00 - 1h 45m)">Show Gala &amp; Recuerdo Total (S/. 480.00 - 1h 45m)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="eventDate" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Fecha del Evento</label>
+                  <input type="date" id="eventDate" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white focus:outline-none focus:border-gold" />
+                </div>
+                <div>
+                  <label for="timeSlot" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Bloque Horario</label>
+                  <select id="timeSlot" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
+                    <option value="Noche (Serenata / Fiesta principal)">Noche (Estelar)</option>
+                    <option value="Mañana (Amanecer / Despertar de cumpleaños)">Mañana / Amanecer</option>
+                    <option value="Tarde (Almuerzo / Reunión familiar)">Tarde</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="musicStyle" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Repertorio Preferido</label>
+                  <select id="musicStyle" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
+                    <option value="Variado (Rancheras + Cumbia festiva)">Variado (Ranchera + Cumbia)</option>
+                    <option value="Rancheras tradicionales">Solo Rancheras</option>
+                    <option value="Románticas y Serenata">Románticas</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="dedicationText" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light">Idea para tu Dedicatoria Personalizada</label>
+                  <button type="button" id="inspire-dedication-btn" class="text-xs text-gold hover:underline font-medium flex items-center gap-1">
+                    <i class="fa-solid fa-sparkles"></i> Sugerir frase emotiva
+                  </button>
+                </div>
+                <textarea id="dedicationText" rows="2" placeholder="Ej. Gracias mamá por ser el pilar de nuestra familia, hoy celebramos tu vida con todo nuestro amor..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder-white/50 focus:outline-none focus:border-gold"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <button type="submit" class="flex-1 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-extrabold text-sm uppercase tracking-wider py-4 px-6 rounded-2xl shadow-gold-glow transition-all flex items-center justify-center gap-2">
+                  <i class="fa-brands fa-whatsapp text-xl"></i>
+                  <span>Enviar Cotización por WhatsApp</span>
+                </button>
+                <button type="button" id="copy-quote-btn" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-displaybrand font-bold text-sm uppercase tracking-wider py-4 px-5 rounded-2xl transition-all flex items-center justify-center gap-2">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>Copiar Resumen</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Vista Previa en Vivo del Mensaje + Datos de Contacto Directo -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="bg-white text-slate-800 rounded-2xl p-6 shadow-xl border border-gold/40">
+              <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-9 h-9 rounded-full bg-[#25D366] text-white flex items-center justify-center">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="font-displaybrand font-bold text-sm text-cobalt-dark">Mariachi Fest Tocache</p>
+                    <p class="text-[11px] text-emerald-600 font-medium">● En línea • Respuesta inmediata</p>
+                  </div>
+                </div>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-cobalt-soft text-cobalt font-semibold">Vista previa</span>
+              </div>
+
+              <div id="whatsapp-preview" class="bg-[#E7FFDB] text-slate-800 p-4 rounded-2xl rounded-tl-none text-xs sm:text-sm leading-relaxed whitespace-pre-line font-sans shadow-inner">
+                ¡Hola Mariachi Fest! 🎺✨ Quisiera consultar disponibilidad en Tocache para celebrar un *Cumpleaños Sorpresa*...
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                <span>Pagos aceptados:</span>
+                <div class="flex items-center gap-2 font-semibold text-cobalt-dark">
+                  <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800">Yape</span>
+                  <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-900">BCP</span>
+                  <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Efectivo</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Alianzas Locales y Llamada Directa -->
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/15 space-y-3">
+              <p class="font-displaybrand font-bold text-sm text-gold uppercase tracking-wider">
+                ¿Prefieres coordinar por llamada?
+              </p>
+              <p class="text-xs text-white/85 leading-relaxed">
+                Atendemos directamente sin intermediarios para ayudarte a planificar sorpresas de último minuto o combinar tu serenata con arreglos de nuestras <strong>florerías y reposterías aliadas en Tocache</strong>.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a href="tel:+51925815128" class="inline-flex items-center gap-2 text-xs font-displaybrand font-bold bg-white text-cobalt-dark px-4 py-2.5 rounded-xl hover:bg-gold transition-colors">
+                  <i class="fa-solid fa-phone"></i> Llamar Ahora
+                </a>
+                <span class="inline-flex items-center gap-2 text-xs text-white/80 px-3 py-2">
+                  <i class="fa-brands fa-instagram text-gold"></i> @mariachifest_tocache
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== PREGUNTAS FRECUENTES (OBJECIONES RESUELTAS) ==================== -->
+  <section class="py-16 bg-slatebrand-light border-t border-slate-200/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="font-displaybrand font-bold text-xs uppercase tracking-[0.2em] text-cobalt">Resolvemos tus Dudas</span>
+        <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl text-cobalt-dark mt-1">
+          Preguntas Frecuentes
+        </h2>
+      </div>
+
+      <div class="space-y-4">
+        <details class="group bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80" open>
+          <summary class="flex items-center justify-between cursor-pointer font-displaybrand font-bold text-lg text-cobalt-dark list-none">
+            <span>¿Con cuánta anticipación debo reservar mi fecha?</span>
+            <i class="fa-solid fa-chevron-down text-gold transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Sabemos que muchas sorpresas se organizan con poco tiempo (entre 1 y 5 días antes). Contamos con atención ágil por WhatsApp Business para confirmar disponibilidad al instante. Si reservas con 1 o 2 semanas de anticipación, aseguramos con mayor holgura el ensayo de canciones especiales.
+          </p>
+        </details>
+
+        <details class="group bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80">
+          <summary class="flex items-center justify-between cursor-pointer font-displaybrand font-bold text-lg text-cobalt-dark list-none">
+            <span>¿Qué pasa si llueve en Tocache a la hora del evento?</span>
+            <i class="fa-solid fa-chevron-down text-gold transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Contamos con un protocolo de contingencia climática para la selva alta: protegemos nuestros equipos de amplificación e instrumentos y coordinamos contigo un espacio techado o reprogramación flexible de horario sin penalidades ocultas para que tu homenajeado no se quede sin su sorpresa.
+          </p>
+        </details>
+
+        <details class="group bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80">
+          <summary class="flex items-center justify-between cursor-pointer font-displaybrand font-bold text-lg text-cobalt-dark list-none">
+            <span>¿Por qué elegir Mariachi Fest frente a opciones informales más baratas?</span>
+            <i class="fa-solid fa-chevron-down text-gold transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Con Mariachi Fest eliminas el riesgo de tardanzas, trajes descuidados o presentaciones improvisadas. Garantizamos 4 músicos con traje formal impecable, calidad vocal e instrumental superior, repertorio híbrido (rancheras y cumbia), dedicatoria personalizada guiada y confirmación formal por escrito.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-cobalt-dark text-white pt-16 pb-10 border-t border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <svg class="w-10 h-10" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M55 10H65V25C68 27 69 31 67 35C71 39 71 47 65 50H55C49 47 49 39 53 35C51 31 52 27 55 25V10Z" fill="#D4AF37"/>
+              <path d="M16 56H38V64H16V56Z" fill="#FFFFFF"/>
+              <path d="M38 35C38 27 48 27 51 34L60 52L69 34C72 27 82 27 82 35V84L75 91V43L60 70L45 43V91L38 84V35Z" fill="#FFFFFF"/>
+              <path d="M31 60C31 74 42 82 58 82H62C78 82 89 74 89 60C89 48 80 43 72 46L74 52C79 50 82 54 82 60C82 69 74 75 61 75H59C46 75 38 69 38 60C38 54 41 50 46 52L48 46C40 43 31 48 31 60Z" fill="#D4AF37"/>
+              <path d="M82 56C93 56 102 51 107 44H111V76H107C102 69 93 64 82 64V56Z" fill="#D4AF37"/>
+              <rect x="60" y="92" width="10" height="10" transform="rotate(45 60 92)" fill="#D4AF37"/>
+            </svg>
+            <div>
+              <span class="block font-serifbrand font-bold text-2xl tracking-wider text-white">MARIACHI FEST</span>
+              <span class="block text-xs text-gold">@mariachifest_tocache</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/80 leading-relaxed max-w-md">
+            “Más que música, creamos emociones imborrables”. Servicios profesionales de entretenimiento musical en vivo en la provincia de Tocache, San Martín.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-displaybrand font-bold text-sm uppercase tracking-wider text-gold">Enlaces Rápidos</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li><a href="#experiencia" class="hover:text-gold transition-colors">Nuestra Esencia</a></li>
+            <li><a href="#paquetes" class="hover:text-gold transition-colors">Paquetes y Tarifas</a></li>
+            <li><a href="#repertorio" class="hover:text-gold transition-colors">Repertorio Versátil</a></li>
+            <li><a href="#cotizador" class="hover:text-gold transition-colors">Cotizador WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-displaybrand font-bold text-sm uppercase tracking-wider text-gold">Canales Oficiales</h4>
+          <p class="text-sm text-white/80">
+            <i class="fa-solid fa-location-dot text-gold mr-2"></i> Zona Urbana y alrededores — Tocache, San Martín, Perú
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="#cotizador" aria-label="WhatsApp Business" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+            </a>
+            <a href="https://www.facebook.com/share/151EaW6jrWB/" aria-label="Facebook" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#1877F2] text-white flex items-center justify-center transition-colors">
+              <i class="fa-brands fa-facebook-f text-lg"></i>
+            </a>
+            <a href="https://www.facebook.com/share/151EaW6jrWB/" aria-label="TikTok" class="w-11 h-11 rounded-full bg-white/10 hover:bg-mexican text-white flex items-center justify-center transition-colors">
+              <i class="fa-brands fa-tiktok text-lg"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p>&copy; 2027 Mariachi Fest Tocache. Todos los derechos reservados.</p>
+        <p>Hecho con pasión musical en Tocache, San Martín – Perú.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+  <a href="#cotizador" aria-label="Cotizar por WhatsApp Business" class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-displaybrand font-bold text-sm px-5 py-3.5 rounded-full shadow-2xl transition-transform hover:scale-105">
+    <i class="fa-brands fa-whatsapp text-2xl"></i>
+    <span class="hidden sm:inline">Cotizar Ahora</span>
+  </a>
+
+  <!-- ==================== CAJA DE MENSAJES (REEMPLAZO DE ALERT) ==================== -->
+  <div id="toast-box" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-cobalt-dark text-white border border-gold px-6 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 text-sm font-medium">
+    <i class="fa-solid fa-circle-check text-gold text-lg"></i>
+    <span id="toast-message">Mensaje copiado al portapapeles</span>
+  </div>
+
+  <!-- ==================== LÓGICA JAVASCRIPT ==================== -->
+  <script>
+    // 1. Datos del Repertorio Versátil (Cumpleaños, Rancheras y Cumbia)
+    const songsData = [
+      { title: "Las Mañanitas (Versión Gala)", artist: "Clásico de Cumpleaños", category: "cumpleanos", tag: "Cumpleaños" },
+      { title: "En Tu Día", artist: "Javier Solís", category: "cumpleanos", tag: "Cumpleaños" },
+      { title: "Feliz Cumpleaños", artist: "Arreglo Mariachi Fest", category: "cumpleanos", tag: "Cumpleaños" },
+      { title: "Amor Eterno", artist: "Rocío Dúrcal / Juan Gabriel", category: "cumpleanos", tag: "Dedicatoria Mamá" },
+      { title: "Si Nos Dejan", artist: "José Alfredo Jiménez", category: "rancheras", tag: "Serenata Romántica" },
+      { title: "El Rey", artist: "Vicente Fernández", category: "rancheras", tag: "Ranchera Clásica" },
+      { title: "Mujeres Divinas", artist: "Vicente Fernández", category: "rancheras", tag: "Ranchera Clásica" },
+      { title: "Hermoso Cariño", artist: "Vicente Fernández", category: "rancheras", tag: "Serenata" },
+      { title: "Mix Cumbias Peruanas en Mariachi", artist: "Arreglo Festivo Tocache", category: "cumbia", tag: "Cumbia Festiva" },
+      { title: "Soledad / Oye traicionera", artist: "Adaptación Mariachi Fest", category: "cumbia", tag: "Cumbia Festiva" },
+      { title: "Cómo Te Voy a Olvidar", artist: "Adaptación Mariachi Fest", category: "cumbia", tag: "Cumbia Bailable" },
+      { title: "La Bikina", artist: "Luis Miguel", category: "rancheras", tag: "Gala" }
+    ];
+
+    // Frases de dedicatoria sugeridas según tono "El Amante"
+    const dedicationSuggestions = [
+      "Hoy celebramos tu vida y todo el amor que nos das cada día. ¡Feliz cumpleaños, te amamos con el alma!",
+      "Más que canciones, hoy queremos regalarte un abrazo eterno hecho música. Gracias por ser nuestro mayor orgullo.",
+      "Cada nota de esta serenata lleva el cariño y la gratitud de toda tu familia en Tocache. ¡Que seas inmensamente feliz!",
+      "Porque los momentos más especiales merecen quedarse para siempre en el corazón. ¡Feliz día!",
+      "Que cada acorde de esta serenata te recuerde lo valioso(a) e irreemplazable que eres en nuestras vidas.",
+      "Cuando las palabras no alcanzan para decir cuánto te queremos, dejamos que la música hable por nosotros.",
+      "A la distancia o a tu lado, nuestro amor siempre encuentra la forma de abrazarte. ¡Disfruta tu serenata!",
+      "Por las risas compartidas, los consejos y tu amor incondicional: hoy celebramos la dicha de tenerte.",
+      "Que la alegría de estas canciones ilumine tu día tanto como tú iluminas nuestras vidas. ¡Te queremos muchísimo!",
+      "Un pequeño detalle lleno de amor para alguien que se merece el mundo entero. ¡Muchas felicidades!"
+    ];
+    let suggestionIndex = 0;
+
+    // Función para mostrar notificaciones elegantes sin usar alert()
+    function showToast(msg) {
+      const toast = document.getElementById('toast-box');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.toastTimeout);
+      window.toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3500);
+    }
+
+    // 2. Renderizar tarjetas del repertorio
+    function renderSongs(filter = 'all') {
+      const grid = document.getElementById('repertorio-grid');
+      grid.innerHTML = '';
+
+      const filtered = filter === 'all' ? songsData : songsData.filter(s => s.category === filter);
+
+      filtered.forEach(song => {
+        const card = document.createElement('div');
+        card.className = 'bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 flex items-center justify-between gap-4 transition-all';
+        card.innerHTML = `
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-gold/20 text-gold flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-music"></i>
+            </div>
+            <div>
+              <span class="text-[11px] font-displaybrand font-bold uppercase tracking-wider text-gold-light">${song.tag}</span>
+              <h4 class="font-serifbrand font-bold text-xl text-white leading-snug">${song.title}</h4>
+              <p class="text-xs text-white/70">${song.artist}</p>
+            </div>
+          </div>
+          <button type="button" onclick="addSongToQuote('${song.title.replace(/'/g, "\\'")}')" title="Incluir en mi cotización" class="p-3 rounded-xl bg-white/10 hover:bg-gold hover:text-cobalt-dark text-gold transition-colors shrink-0">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    // 3. Seleccionar paquete desde las tarjetas de precios
+    window.selectPackage = function(pkgName) {
+      const select = document.getElementById('packageSelect');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === pkgName) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      updatePreview();
+      document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
+      showToast('Paquete seleccionado en el cotizador');
+    };
+
+    // Agregar canción sugerida al campo de dedicatoria/notas
+    window.addSongToQuote = function(songTitle) {
+      const textarea = document.getElementById('dedicationText');
+      const current = textarea.value.trim();
+      const note = `Canción deseada: "${songTitle}".`;
+      if (!current.includes(songTitle)) {
+        textarea.value = current ? `${current} ${note}` : note;
+      }
+      updatePreview();
+      document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
+      showToast(`"${songTitle}" añadida a tu solicitud`);
+    };
+
+    // 4. Actualizar vista previa de WhatsApp Business en tiempo real
+    function buildWhatsAppMessage() {
+      const clientName = document.getElementById('clientName').value.trim() || 'un cliente';
+      const honoreeName = document.getElementById('honoreeName').value.trim() || 'alguien muy especial';
+      const eventType = document.getElementById('eventType').value;
+      const pkg = document.getElementById('packageSelect').value;
+      const dateVal = document.getElementById('eventDate').value;
+      const timeSlot = document.getElementById('timeSlot').value;
+      const musicStyle = document.getElementById('musicStyle').value;
+      const dedication = document.getElementById('dedicationText').value.trim();
+
+      const formattedDate = dateVal ? dateVal : 'Por confirmar';
+
+      let message = `¡Hola Mariachi Fest Tocache! 🎺✨\n`;
+      message += `Soy *${clientName}* y quisiera consultar disponibilidad para sorprender a *${honoreeName}*:\n\n`;
+      message += `• *Celebración:* ${eventType}\n`;
+      message += `• *Paquete:* ${pkg}\n`;
+      message += `• *Fecha:* ${formattedDate}\n`;
+      message += `• *Horario:* ${timeSlot}\n`;
+      message += `• *Repertorio:* ${musicStyle}\n`;
+      if (dedication) {
+        message += `• *Detalle / Dedicatoria:* ${dedication}\n`;
+      }
+      message += `\nQuedo atento(a) para coordinar los detalles y el adelanto del 50%. ¡Gracias! ❤️`;
+
+      return message;
+    }
+
+    function updatePreview() {
+      const previewEl = document.getElementById('whatsapp-preview');
+      previewEl.textContent = buildWhatsAppMessage();
+    }
+
+    // Inicialización al cargar DOM
+    document.addEventListener('DOMContentLoaded', () => {
+      // Establecer fecha mínima hoy en el selector de fecha
+      const dateInput = document.getElementById('eventDate');
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+
+      // Renderizar repertorio inicial
+      renderSongs('all');
+
+      // Listeners de filtros de repertorio
+      document.querySelectorAll('.rep-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.rep-filter-btn').forEach(b => {
+            b.classList.remove('active', 'bg-gold', 'text-cobalt-dark');
+            b.classList.add('bg-white/10', 'text-white');
+          });
+          btn.classList.add('active', 'bg-gold', 'text-cobalt-dark');
+          btn.classList.remove('bg-white/10', 'text-white');
+          renderSongs(btn.dataset.filter);
+        });
+      });
+
+      // Listeners para actualizar vista previa del cotizador
+      ['clientName', 'honoreeName', 'eventType', 'packageSelect', 'eventDate', 'timeSlot', 'musicStyle', 'dedicationText'].forEach(id => {
+        document.getElementById(id).addEventListener('input', updatePreview);
+        document.getElementById(id).addEventListener('change', updatePreview);
+      });
+
+      // Botón de inspiración para dedicatoria
+      document.getElementById('inspire-dedication-btn').addEventListener('click', () => {
+        const textarea = document.getElementById('dedicationText');
+        textarea.value = dedicationSuggestions[suggestionIndex];
+        suggestionIndex = (suggestionIndex + 1) % dedicationSuggestions.length;
+        updatePreview();
+        showToast('Frase emotiva sugerida aplicada');
+      });
+
+      // Botón Copiar Resumen (compatible con iframe usando execCommand)
+      document.getElementById('copy-quote-btn').addEventListener('click', () => {
+        const textToCopy = buildWhatsAppMessage();
+        const tempArea = document.createElement('textarea');
+        tempArea.value = textToCopy;
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        try {
+          document.execCommand('copy');
+          showToast('Resumen copiado listo para pegar en WhatsApp');
+        } catch (err) {
+          showToast('No se pudo copiar automáticamente');
+        }
+        document.body.removeChild(tempArea);
+      });
+
+      // Envío del formulario hacia WhatsApp Business
+      document.getElementById('quote-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const msg = encodeURIComponent(buildWhatsAppMessage());
+        // Número referencial de WhatsApp Business en Perú (+51)
+        const waUrl = `https://wa.me/51925815128?text=${msg}`;
+        showToast('Abriendo WhatsApp Business con tu cotización...');
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+
+      // Menú móvil toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Resaltado activo en navegación (al hacer clic y al hacer scroll)
+      const navLinks = document.querySelectorAll('.nav-link[data-section]');
+      const trackedSections = ['experiencia', 'paquetes', 'repertorio', 'proceso', 'cotizador']
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+      function setActiveNav(sectionId) {
+        navLinks.forEach(link => {
+          const isMatch = link.dataset.section === sectionId;
+          if (link.classList.contains('mobile-link')) {
+            link.classList.toggle('text-gold', isMatch);
+            link.classList.toggle('bg-white/10', isMatch);
+            link.classList.toggle('font-bold', isMatch);
+            link.classList.toggle('text-white', !isMatch);
+          } else {
+            link.classList.toggle('text-gold', isMatch);
+            link.classList.toggle('border-gold', isMatch);
+            link.classList.toggle('font-semibold', isMatch);
+            link.classList.toggle('border-transparent', !isMatch);
+          }
+        });
+      }
+
+      // Activar inmediatamente al hacer clic
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          setActiveNav(link.dataset.section);
+        });
+      });
+
+      // Actualizar automáticamente según la sección visible en pantalla (Scroll Spy)
+      function updateActiveSectionOnScroll() {
+        const scrollPosition = window.scrollY + 180;
+        let currentSectionId = '';
+
+        trackedSections.forEach(section => {
+          const top = section.offsetTop;
+          const height = section.offsetHeight;
+          if (scrollPosition >= top && scrollPosition < top + height) {
+            currentSectionId = section.id;
+          }
+        });
+
+        setActiveNav(currentSectionId);
+      }
+
+      window.addEventListener('scroll', updateActiveSectionOnScroll, { passive: true });
+      updateActiveSectionOnScroll();
+
+      // Vista previa inicial
+      updatePreview();
+    });
+  </script>
+</body>
+</html>
