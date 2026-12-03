@@ -99,16 +99,16 @@
           <a href="#experiencia" data-section="experiencia" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Nuestra Esencia</a>
           <a href="#paquetes" data-section="paquetes" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Paquetes y Tarifas</a>
           <a href="#repertorio" data-section="repertorio" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Repertorio</a>
+          <a href="#presentaciones" data-section="presentaciones" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Nuestras Presentaciones</a>
           <a href="#proceso" data-section="proceso" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Cómo Reservar</a>
-          <a href="#cotizador" data-section="cotizador" class="nav-link hover:text-gold transition-colors py-2 border-b-2 border-transparent">Cotizador Rápido</a>
         </nav>
 
         <!-- Botón CTA Header + Menú Móvil -->
         <div class="flex items-center gap-3">
-          <a href="#cotizador" class="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-bold text-sm px-5 py-3 rounded-full shadow-gold-glow transition-all transform hover:-translate-y-0.5">
+          <button type="button" onclick="openQuoteDrawer()" class="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-bold text-sm px-5 py-3 rounded-full shadow-gold-glow transition-all transform hover:-translate-y-0.5">
             <i class="fa-brands fa-whatsapp text-lg"></i>
-            <span>Reservar Fecha</span>
-          </a>
+            <span>Reserva Rápida</span>
+          </button>
           <button id="mobile-menu-btn" type="button" class="lg:hidden p-3 rounded-xl text-white hover:bg-white/10 focus:outline-none" aria-label="Abrir menú">
             <i class="fa-solid fa-bars text-xl"></i>
           </button>
@@ -121,10 +121,11 @@
       <a href="#experiencia" data-section="experiencia" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Nuestra Esencia</a>
       <a href="#paquetes" data-section="paquetes" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Paquetes y Tarifas</a>
       <a href="#repertorio" data-section="repertorio" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Repertorio Versátil</a>
+      <a href="#presentaciones" data-section="presentaciones" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Nuestras Presentaciones</a>
       <a href="#proceso" data-section="proceso" class="mobile-link nav-link block px-4 py-3 rounded-xl text-white hover:bg-white/10 font-medium">Cómo Reservar</a>
-      <a href="#cotizador" class="mobile-link block px-4 py-3 rounded-xl bg-gold text-cobalt-dark font-displaybrand font-bold text-center mt-3">
-        <i class="fa-brands fa-whatsapp mr-1.5"></i> Cotizar por WhatsApp
-      </a>
+      <button type="button" onclick="openQuoteDrawer()" class="mobile-link w-full block px-4 py-3 rounded-xl bg-gold text-cobalt-dark font-displaybrand font-bold text-center mt-3">
+        <i class="fa-brands fa-whatsapp mr-1.5"></i> Reserva Rápida
+      </button>
     </div>
   </header>
 
@@ -156,10 +157,10 @@
 
           <!-- Botones de Acción -->
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-            <a href="#cotizador" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-bold text-base px-8 py-4 rounded-full shadow-gold-glow transition-all transform hover:-translate-y-0.5">
+            <button type="button" onclick="openQuoteDrawer()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-bold text-base px-8 py-4 rounded-full shadow-gold-glow transition-all transform hover:-translate-y-0.5">
               <i class="fa-brands fa-whatsapp text-xl"></i>
-              <span>Cotizar Mi Sorpresa Ahora</span>
-            </a>
+              <span>Reserva Rápida</span>
+            </button>
             <a href="#paquetes" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-displaybrand font-semibold text-base px-7 py-4 rounded-full transition-all">
               <span>Ver Paquetes desde S/. 240</span>
               <i class="fa-solid fa-arrow-down text-sm text-gold"></i>
@@ -437,10 +438,6 @@
                 <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
                 <span>Agrupación completa de 4 músicos de gala y excelencia vocal.</span>
               </li>
-              <li class="flex items-start gap-3">
-                <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
-                <span>Puntualidad garantizada y confirmación formal por escrito.</span>
-              </li>
             </ul>
           </div>
 
@@ -549,6 +546,133 @@
     </div>
   </section>
 
+  <!-- ==================== CARRUSEL: NUESTRAS PRESENTACIONES ==================== -->
+  <section id="presentaciones" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="font-displaybrand font-bold text-sm uppercase tracking-[0.2em] text-passion">Momentos Reales y Puesta en Escena</span>
+        <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl lg:text-5xl text-cobalt-dark mt-2">
+          Nuestras Presentaciones
+        </h2>
+        <p class="text-slate-600 mt-4 text-base sm:text-lg">
+          Cada show es una experiencia única: trajes impecables, trompetas vibrantes, guitarrón y dedicatorias que hacen brillar los ojos de quien más amas.
+        </p>
+      </div>
+
+      <!-- Contenedor Principal del Carrusel -->
+      <div class="relative max-w-5xl mx-auto">
+        <div id="carousel-viewport" class="relative overflow-hidden rounded-3xl shadow-2xl border-2 border-gold/40 bg-cobalt-dark aspect-[16/10] sm:aspect-[16/9]">
+          
+          <!-- Pista de Diapositivas -->
+          <div id="carousel-track" class="flex h-full transition-transform duration-500 ease-out">
+            
+            <!-- Slide 1 -->
+            <div class="carousel-slide relative w-full h-full shrink-0">
+              <img 
+                src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80" 
+                onerror="this.onerror=null;this.src='https://placehold.co/1200x675/00327A/D4AF37?text=Serenatas+de+Cumpleanos+en+Tocache';"
+                alt="Agrupación de mariachis interpretando serenata nocturna" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cobalt-dark/95 via-cobalt-dark/30 to-transparent"></div>
+              <div class="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 right-6 sm:right-10 text-white">
+                <span class="inline-block px-3 py-1 rounded-full bg-gold text-cobalt-dark font-displaybrand font-bold text-xs uppercase tracking-wider mb-2">
+                  Serenatas Nocturnas
+                </span>
+                <h3 class="font-serifbrand font-bold text-2xl sm:text-4xl text-white">Emoción bajo las luces de Tocache</h3>
+                <p class="text-xs sm:text-base text-white/85 mt-1.5 max-w-2xl">
+                  Sorpresas inolvidables con sonido calibrado y repertorio romántico para celebrar a lo grande.
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide relative w-full h-full shrink-0">
+              <img 
+                src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=1200&q=80" 
+                onerror="this.onerror=null;this.src='https://placehold.co/1200x675/0047AB/D4AF37?text=Trompetas+y+Guitarras+en+Vivo';"
+                alt="Trompeta dorada y ejecución musical de gala" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cobalt-dark/95 via-cobalt-dark/30 to-transparent"></div>
+              <div class="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 right-6 sm:right-10 text-white">
+                <span class="inline-block px-3 py-1 rounded-full bg-passion text-white font-displaybrand font-bold text-xs uppercase tracking-wider mb-2">
+                  Excelencia Instrumental
+                </span>
+                <h3 class="font-serifbrand font-bold text-2xl sm:text-4xl text-white">Trompetas, Guitarrón y Voces de Gala</h3>
+                <p class="text-xs sm:text-base text-white/85 mt-1.5 max-w-2xl">
+                  Cuatro músicos uniformados con vestuario impecable y afinación cuidada al detalle en cada tema.
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide relative w-full h-full shrink-0">
+              <img 
+                src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80" 
+                onerror="this.onerror=null;this.src='https://placehold.co/1200x675/00327A/E7C860?text=Cumpleanos+y+Celebraciones+Familiares';"
+                alt="Celebración de cumpleaños familiar llena de alegría" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cobalt-dark/95 via-cobalt-dark/30 to-transparent"></div>
+              <div class="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 right-6 sm:right-10 text-white">
+                <span class="inline-block px-3 py-1 rounded-full bg-gold text-cobalt-dark font-displaybrand font-bold text-xs uppercase tracking-wider mb-2">
+                  Cumpleaños y Dedicatorias
+                </span>
+                <h3 class="font-serifbrand font-bold text-2xl sm:text-4xl text-white">El instante en que todos aplauden y se emocionan</h3>
+                <p class="text-xs sm:text-base text-white/85 mt-1.5 max-w-2xl">
+                  Combinamos rancheras clásicas con cumbia festiva para encender la alegría de toda la familia.
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-slide relative w-full h-full shrink-0">
+              <img 
+                src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1200&q=80" 
+                onerror="this.onerror=null;this.src='https://placehold.co/1200x675/002863/D4AF37?text=Acordes+que+Llegan+al+Corazon';"
+                alt="Ejecución de guitarra acústica en serenata personalizada" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cobalt-dark/95 via-cobalt-dark/30 to-transparent"></div>
+              <div class="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 right-6 sm:right-10 text-white">
+                <span class="inline-block px-3 py-1 rounded-full bg-mexican text-white font-displaybrand font-bold text-xs uppercase tracking-wider mb-2">
+                  Show Gala &amp; Recuerdo Total
+                </span>
+                <h3 class="font-serifbrand font-bold text-2xl sm:text-4xl text-white">Canciones a pedido y recuerdos eternos</h3>
+                <p class="text-xs sm:text-base text-white/85 mt-1.5 max-w-2xl">
+                  Ensayamos su canción favorita y capturamos el momento en video vertical para que lo revivas siempre.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Botón Anterior -->
+          <button type="button" id="carousel-prev" aria-label="Presentación anterior" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-cobalt-dark/80 hover:bg-gold text-white hover:text-cobalt-dark border border-gold/50 flex items-center justify-center shadow-lg transition-all">
+            <i class="fa-solid fa-chevron-left text-base sm:text-lg"></i>
+          </button>
+
+          <!-- Botón Siguiente -->
+          <button type="button" id="carousel-next" aria-label="Siguiente presentación" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-cobalt-dark/80 hover:bg-gold text-white hover:text-cobalt-dark border border-gold/50 flex items-center justify-center shadow-lg transition-all">
+            <i class="fa-solid fa-chevron-right text-base sm:text-lg"></i>
+          </button>
+
+        </div>
+
+        <!-- Indicadores (Puntos) + Contador -->
+        <div class="flex items-center justify-center gap-3 mt-6">
+          <button type="button" data-slide="0" aria-label="Ir a diapositiva 1" class="carousel-dot h-3 w-8 rounded-full bg-cobalt transition-all"></button>
+          <button type="button" data-slide="1" aria-label="Ir a diapositiva 2" class="carousel-dot h-3 w-3 rounded-full bg-slate-300 hover:bg-gold transition-all"></button>
+          <button type="button" data-slide="2" aria-label="Ir a diapositiva 3" class="carousel-dot h-3 w-3 rounded-full bg-slate-300 hover:bg-gold transition-all"></button>
+          <button type="button" data-slide="3" aria-label="Ir a diapositiva 4" class="carousel-dot h-3 w-3 rounded-full bg-slate-300 hover:bg-gold transition-all"></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- ==================== PROCESO DE RESERVA EN 4 PASOS ==================== -->
   <section id="proceso" class="py-20 bg-slatebrand-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -593,7 +717,7 @@
 
         <!-- Paso 4 -->
         <div class="bg-white rounded-3xl p-7 relative shadow-cobalt-card border border-slate-100">
-          <span class="w-10 h-10 rounded-full bg-gold text-cobalt-dark font-displaybrand font-extrabold flex items-center justify-center text-lg mb-5">4</span>
+          <span class="w-10 h-10 rounded-full bg-cobalt text-gold font-displaybrand font-extrabold flex items-center justify-center text-lg mb-5">4</span>
           <h3 class="font-displaybrand font-bold text-xl text-cobalt-dark mb-2">Confirmación Escrita y Show</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
             Recibes tu confirmación formal por escrito con todos los detalles. Llegamos puntuales para crear un recuerdo imborrable.
@@ -604,160 +728,131 @@
     </div>
   </section>
 
-  <!-- ==================== COTIZADOR INTELIGENTE Y ASISTENTE DE DEDICATORIA ==================== -->
-  <section id="cotizador" class="py-20 bg-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+  <!-- ==================== PANEL LATERAL DESLIZABLE: RESERVA RÁPIDA ==================== -->
+  <div id="cotizador-overlay" class="fixed inset-0 z-50 hidden">
+    <!-- Fondo oscurecido con desenfoque -->
+    <div id="cotizador-backdrop" class="fixed inset-0 bg-slate-950/65 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+
+    <!-- Cajón lateral derecho -->
+    <aside id="cotizador" role="dialog" aria-modal="true" aria-labelledby="drawer-title" class="fixed inset-y-0 right-0 z-10 w-full max-w-lg bg-gradient-to-br from-cobalt-dark via-cobalt to-[#002B6B] text-white shadow-2xl border-l border-gold/30 flex flex-col transform translate-x-full transition-transform duration-300 ease-out">
       
-      <div class="bg-gradient-to-br from-cobalt-dark via-cobalt to-[#002B6B] rounded-3xl p-6 sm:p-10 lg:p-12 text-white shadow-2xl border border-gold/30">
-        <div class="grid lg:grid-cols-12 gap-10 items-start">
-          
-          <!-- Formulario de Cotización Rápida -->
-          <div class="lg:col-span-7 space-y-6">
-            <div>
-              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/20 text-gold font-displaybrand font-bold text-xs uppercase tracking-wider">
-                <i class="fa-brands fa-whatsapp"></i> Cotización Instantánea
-              </span>
-              <h2 class="font-serifbrand font-bold text-3xl sm:text-4xl text-white mt-2">
-                Prepara tu Sorpresa en Segundos
-              </h2>
-              <p class="text-sm sm:text-base text-white/80 mt-1">
-                Completa los datos de tu celebración y genera al instante tu mensaje listo para WhatsApp Business o cópialo para enviarlo.
-              </p>
-            </div>
-
-            <form id="quote-form" class="space-y-4">
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label for="clientName" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Tu Nombre</label>
-                  <input type="text" id="clientName" placeholder="Ej. Nayeli Castillo" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder-white/50 focus:outline-none focus:border-gold" />
-                </div>
-                <div>
-                  <label for="honoreeName" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">¿A quién vamos a sorprender?</label>
-                  <input type="text" id="honoreeName" placeholder="Ej. Mi mamá Rosa / Mi pareja" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder-white/50 focus:outline-none focus:border-gold" />
-                </div>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label for="eventType" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Tipo de Celebración</label>
-                  <select id="eventType" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
-                    <option value="Cumpleaños Sorpresa">Cumpleaños Sorpresa</option>
-                    <option value="Serenata Romántica">Serenata Romántica</option>
-                    <option value="Aniversario Familiar">Aniversario Familiar</option>
-                    <option value="Día de la Madre / Padre">Día de la Madre / Padre</option>
-                    <option value="Evento Corporativo / Reunión">Evento Corporativo / Reunión</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="packageSelect" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Paquete Elegido</label>
-                  <select id="packageSelect" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
-                    <option value="Show Emoción Completa (S/. 300.00 - 1 hora)" selected>⭐ Show Emoción Completa (S/. 300.00 - 1h)</option>
-                    <option value="Show Esencial (S/. 240.00 - 20 min)">Show Esencial (S/. 240.00 - 20 min)</option>
-                    <option value="Show Gala & Recuerdo Total (S/. 480.00 - 1h 45m)">Show Gala &amp; Recuerdo Total (S/. 480.00 - 1h 45m)</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="grid sm:grid-cols-3 gap-4">
-                <div>
-                  <label for="eventDate" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Fecha del Evento</label>
-                  <input type="date" id="eventDate" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white focus:outline-none focus:border-gold" />
-                </div>
-                <div>
-                  <label for="timeSlot" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Bloque Horario</label>
-                  <select id="timeSlot" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
-                    <option value="Noche (Serenata / Fiesta principal)">Noche (Estelar)</option>
-                    <option value="Mañana (Amanecer / Despertar de cumpleaños)">Mañana / Amanecer</option>
-                    <option value="Tarde (Almuerzo / Reunión familiar)">Tarde</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="musicStyle" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light mb-1.5">Repertorio Preferido</label>
-                  <select id="musicStyle" class="w-full px-4 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white focus:outline-none focus:border-gold">
-                    <option value="Variado (Rancheras + Cumbia festiva)">Variado (Ranchera + Cumbia)</option>
-                    <option value="Rancheras tradicionales">Solo Rancheras</option>
-                    <option value="Románticas y Serenata">Románticas</option>
-                  </select>
-                </div>
-              </div>
-
-              <div>
-                <div class="flex items-center justify-between mb-1.5">
-                  <label for="dedicationText" class="block text-xs font-displaybrand uppercase tracking-wider text-gold-light">Idea para tu Dedicatoria Personalizada</label>
-                  <button type="button" id="inspire-dedication-btn" class="text-xs text-gold hover:underline font-medium flex items-center gap-1">
-                    <i class="fa-solid fa-sparkles"></i> Sugerir frase emotiva
-                  </button>
-                </div>
-                <textarea id="dedicationText" rows="2" placeholder="Ej. Gracias mamá por ser el pilar de nuestra familia, hoy celebramos tu vida con todo nuestro amor..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder-white/50 focus:outline-none focus:border-gold"></textarea>
-              </div>
-
-              <div class="flex flex-col sm:flex-row gap-3 pt-2">
-                <button type="submit" class="flex-1 bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-extrabold text-sm uppercase tracking-wider py-4 px-6 rounded-2xl shadow-gold-glow transition-all flex items-center justify-center gap-2">
-                  <i class="fa-brands fa-whatsapp text-xl"></i>
-                  <span>Enviar Cotización por WhatsApp</span>
-                </button>
-                <button type="button" id="copy-quote-btn" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-displaybrand font-bold text-sm uppercase tracking-wider py-4 px-5 rounded-2xl transition-all flex items-center justify-center gap-2">
-                  <i class="fa-regular fa-copy"></i>
-                  <span>Copiar Resumen</span>
-                </button>
-              </div>
-            </form>
-          </div>
-
-          <!-- Vista Previa en Vivo del Mensaje + Datos de Contacto Directo -->
-          <div class="lg:col-span-5 space-y-5">
-            <div class="bg-white text-slate-800 rounded-2xl p-6 shadow-xl border border-gold/40">
-              <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
-                <div class="flex items-center gap-2.5">
-                  <div class="w-9 h-9 rounded-full bg-[#25D366] text-white flex items-center justify-center">
-                    <i class="fa-brands fa-whatsapp text-lg"></i>
-                  </div>
-                  <div>
-                    <p class="font-displaybrand font-bold text-sm text-cobalt-dark">Mariachi Fest Tocache</p>
-                    <p class="text-[11px] text-emerald-600 font-medium">● En línea • Respuesta inmediata</p>
-                  </div>
-                </div>
-                <span class="text-[11px] px-2.5 py-1 rounded-full bg-cobalt-soft text-cobalt font-semibold">Vista previa</span>
-              </div>
-
-              <div id="whatsapp-preview" class="bg-[#E7FFDB] text-slate-800 p-4 rounded-2xl rounded-tl-none text-xs sm:text-sm leading-relaxed whitespace-pre-line font-sans shadow-inner">
-                ¡Hola Mariachi Fest! 🎺✨ Quisiera consultar disponibilidad en Tocache para celebrar un *Cumpleaños Sorpresa*...
-              </div>
-
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
-                <span>Pagos aceptados:</span>
-                <div class="flex items-center gap-2 font-semibold text-cobalt-dark">
-                  <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800">Yape</span>
-                  <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-900">BCP</span>
-                  <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Efectivo</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Alianzas Locales y Llamada Directa -->
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/15 space-y-3">
-              <p class="font-displaybrand font-bold text-sm text-gold uppercase tracking-wider">
-                ¿Prefieres coordinar por llamada?
-              </p>
-              <p class="text-xs text-white/85 leading-relaxed">
-                Atendemos directamente sin intermediarios para ayudarte a planificar sorpresas de último minuto o combinar tu serenata con arreglos de nuestras <strong>florerías y reposterías aliadas en Tocache</strong>.
-              </p>
-              <div class="flex flex-wrap gap-3 pt-1">
-                <a href="tel:+51925815128" class="inline-flex items-center gap-2 text-xs font-displaybrand font-bold bg-white text-cobalt-dark px-4 py-2.5 rounded-xl hover:bg-gold transition-colors">
-                  <i class="fa-solid fa-phone"></i> Llamar Ahora
-                </a>
-                <span class="inline-flex items-center gap-2 text-xs text-white/80 px-3 py-2">
-                  <i class="fa-brands fa-instagram text-gold"></i> @mariachifest_tocache
-                </span>
-              </div>
-            </div>
-          </div>
-
+      <!-- Cabecera fija del panel -->
+      <div class="px-6 py-5 border-b border-white/15 flex items-center justify-between gap-4 shrink-0 bg-cobalt-dark/60">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gold/20 text-gold font-displaybrand font-bold text-[11px] uppercase tracking-wider">
+            <i class="fa-brands fa-whatsapp"></i> Reserva Rápida
+          </span>
+          <h2 id="drawer-title" class="font-serifbrand font-bold text-2xl sm:text-3xl text-white mt-1">
+            Cotiza tu Serenata en 3 Pasos
+          </h2>
         </div>
+        <button type="button" id="close-drawer-btn" aria-label="Cerrar ventana de reserva" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold hover:text-cobalt-dark text-white flex items-center justify-center transition-colors shrink-0">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
       </div>
 
-    </div>
-  </section>
+      <!-- Cuerpo con scroll interno -->
+      <div class="flex-1 overflow-y-auto px-6 py-5">
+        <p class="text-xs sm:text-sm text-white/80 mb-5">
+          Elige lo esencial y envíalo directo a nuestro WhatsApp. Nosotros te ayudamos con los detalles.
+        </p>
+
+        <!-- Formulario Minimalista -->
+        <form id="quote-form" class="space-y-4">
+          
+          <!-- Paso 1: Paquete -->
+          <div class="bg-white/5 border border-white/15 rounded-2xl p-4">
+            <label for="packageSelect" class="flex items-center gap-2 text-xs font-displaybrand font-bold uppercase tracking-wider text-gold mb-2">
+              <span class="w-5 h-5 rounded-full bg-gold text-cobalt-dark flex items-center justify-center text-[11px] font-extrabold">1</span>
+              <span>Elige tu Paquete</span>
+            </label>
+            <select id="packageSelect" class="w-full px-3.5 py-3 rounded-xl bg-cobalt-dark border border-white/25 text-white text-sm font-medium focus:outline-none focus:border-gold">
+              <option value="Show Emoción Completa (S/. 300.00 - 1 hora)" selected>⭐ Show Emoción Completa — S/. 300.00 (1 hora)</option>
+              <option value="Show Esencial (S/. 240.00 - 20 min)">Show Esencial — S/. 240.00 (20 min)</option>
+              <option value="Show Gala & Recuerdo Total (S/. 480.00 - 1h 45m)">Show Gala &amp; Recuerdo Total — S/. 480.00 (VIP)</option>
+            </select>
+          </div>
+
+          <!-- Paso 2: Cuándo y Qué Celebramos -->
+          <div class="bg-white/5 border border-white/15 rounded-2xl p-4 space-y-3">
+            <div class="flex items-center gap-2 text-xs font-displaybrand font-bold uppercase tracking-wider text-gold">
+              <span class="w-5 h-5 rounded-full bg-gold text-cobalt-dark flex items-center justify-center text-[11px] font-extrabold">2</span>
+              <span>Fecha, Horario y Motivo</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label for="eventType" class="block text-xs text-white/75 mb-1">Motivo</label>
+                <select id="eventType" class="w-full px-3 py-2.5 rounded-xl bg-cobalt-dark border border-white/25 text-white text-sm focus:outline-none focus:border-gold">
+                  <option value="Cumpleaños Sorpresa">Cumpleaños</option>
+                  <option value="Serenata Romántica">Serenata</option>
+                  <option value="Aniversario Familiar">Aniversario</option>
+                  <option value="Celebración Especial">Otro evento</option>
+                </select>
+              </div>
+              <div>
+                <label for="eventDate" class="block text-xs text-white/75 mb-1">Fecha</label>
+                <input type="date" id="eventDate" required class="w-full px-3 py-2.5 rounded-xl bg-white/10 border border-white/25 text-white text-sm focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label for="timeSlot" class="block text-xs text-white/75 mb-1">Momento</label>
+                <select id="timeSlot" class="w-full px-3 py-2.5 rounded-xl bg-cobalt-dark border border-white/25 text-white text-sm focus:outline-none focus:border-gold">
+                  <option value="Noche">Noche</option>
+                  <option value="Mañana / Amanecer">Mañana</option>
+                  <option value="Tarde">Tarde</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paso 3: Datos básicos y dedicatoria -->
+          <div class="bg-white/5 border border-white/15 rounded-2xl p-4 space-y-3">
+            <div class="flex items-center gap-2 text-xs font-displaybrand font-bold uppercase tracking-wider text-gold">
+              <span class="w-5 h-5 rounded-full bg-gold text-cobalt-dark flex items-center justify-center text-[11px] font-extrabold">3</span>
+              <span>Tus Datos</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input type="text" id="clientName" placeholder="Tu nombre (Ej. Nayeli)" required class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/25 text-white text-sm placeholder-white/50 focus:outline-none focus:border-gold" />
+              <input type="text" id="honoreeName" placeholder="¿Para quién es? (Ej. Mamá)" required class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/25 text-white text-sm placeholder-white/50 focus:outline-none focus:border-gold" />
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="dedicationText" class="text-xs text-white/75">Dedicatoria o canciones (opcional)</label>
+                <button type="button" id="inspire-dedication-btn" class="text-xs text-gold hover:underline font-medium flex items-center gap-1">
+                  <i class="fa-solid fa-sparkles"></i> Sugerir frase
+                </button>
+              </div>
+              <textarea id="dedicationText" rows="2" placeholder="Escribe un mensaje breve o las canciones que elegiste..." class="w-full px-3.5 py-2 rounded-xl bg-white/10 border border-white/25 text-white text-sm placeholder-white/50 focus:outline-none focus:border-gold"></textarea>
+            </div>
+          </div>
+
+          <!-- Botón Principal de Acción -->
+          <div class="pt-1 space-y-3">
+            <button type="submit" class="w-full bg-gold hover:bg-gold-light text-cobalt-dark font-displaybrand font-extrabold text-sm sm:text-base uppercase tracking-wider py-4 px-5 rounded-2xl shadow-gold-glow transition-all flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              <span>Consultar por WhatsApp</span>
+            </button>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-white/75 px-1">
+              <span>Adelanto 50% vía <strong class="text-white">Yape, BCP o Efectivo</strong></span>
+              <div class="flex items-center gap-2.5">
+                <button type="button" id="copy-quote-btn" class="text-gold-light hover:text-gold underline">
+                  Copiar texto
+                </button>
+                <span>•</span>
+                <a href="tel:+51925815128" class="text-gold-light hover:text-gold underline">
+                  Llamar
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </aside>
+  </div>
 
   <!-- ==================== PREGUNTAS FRECUENTES (OBJECIONES RESUELTAS) ==================== -->
   <section class="py-16 bg-slatebrand-light border-t border-slate-200/70">
@@ -834,7 +929,8 @@
             <li><a href="#experiencia" class="hover:text-gold transition-colors">Nuestra Esencia</a></li>
             <li><a href="#paquetes" class="hover:text-gold transition-colors">Paquetes y Tarifas</a></li>
             <li><a href="#repertorio" class="hover:text-gold transition-colors">Repertorio Versátil</a></li>
-            <li><a href="#cotizador" class="hover:text-gold transition-colors">Cotizador WhatsApp</a></li>
+            <li><a href="#presentaciones" class="hover:text-gold transition-colors">Nuestras Presentaciones</a></li>
+            <li><button type="button" onclick="openQuoteDrawer()" class="hover:text-gold transition-colors text-left">Reserva Rápida</button></li>
           </ul>
         </div>
 
@@ -844,13 +940,13 @@
             <i class="fa-solid fa-location-dot text-gold mr-2"></i> Zona Urbana y alrededores — Tocache, San Martín, Perú
           </p>
           <div class="flex items-center gap-3 pt-2">
-            <a href="#cotizador" aria-label="WhatsApp Business" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors">
+            <a href="https://wa.me/51925815128" aria-label="WhatsApp Business" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors">
               <i class="fa-brands fa-whatsapp text-xl"></i>
             </a>
             <a href="https://www.facebook.com/share/151EaW6jrWB/" aria-label="Facebook" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#1877F2] text-white flex items-center justify-center transition-colors">
               <i class="fa-brands fa-facebook-f text-lg"></i>
             </a>
-            <a href="https://www.facebook.com/share/151EaW6jrWB/" aria-label="TikTok" class="w-11 h-11 rounded-full bg-white/10 hover:bg-mexican text-white flex items-center justify-center transition-colors">
+            <a href="https://www.tiktok.com/@mariachi_fest_tocache?is_from_webapp=1&sender_device=pc" aria-label="TikTok" class="w-11 h-11 rounded-full bg-white/10 hover:bg-mexican text-white flex items-center justify-center transition-colors">
               <i class="fa-brands fa-tiktok text-lg"></i>
             </a>
           </div>
@@ -865,11 +961,11 @@
     </div>
   </footer>
 
-  <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
-  <a href="#cotizador" aria-label="Cotizar por WhatsApp Business" class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-displaybrand font-bold text-sm px-5 py-3.5 rounded-full shadow-2xl transition-transform hover:scale-105">
+  <!-- ==================== BOTÓN FLOTANTE DE RESERVA RÁPIDA ==================== -->
+  <button type="button" onclick="openQuoteDrawer()" aria-label="Abrir Reserva Rápida" class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-displaybrand font-bold text-sm px-5 py-3.5 rounded-full shadow-2xl transition-transform hover:scale-105">
     <i class="fa-brands fa-whatsapp text-2xl"></i>
-    <span class="hidden sm:inline">Cotizar Ahora</span>
-  </a>
+    <span class="hidden sm:inline">Reserva Rápida</span>
+  </button>
 
   <!-- ==================== CAJA DE MENSAJES (REEMPLAZO DE ALERT) ==================== -->
   <div id="toast-box" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-cobalt-dark text-white border border-gold px-6 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 text-sm font-medium">
@@ -925,33 +1021,29 @@
     // 2. Renderizar tarjetas del repertorio
     function renderSongs(filter = 'all') {
       const grid = document.getElementById('repertorio-grid');
-      grid.innerHTML = '';
+      if (!grid) return;
 
-      const filtered = filter === 'all' ? songsData : songsData.filter(s => s.category === filter);
+      const filtered = filter === 'all'
+        ? songsData
+        : songsData.filter(song => song.category === filter);
 
-      filtered.forEach(song => {
-        const card = document.createElement('div');
-        card.className = 'bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 flex items-center justify-between gap-4 transition-all';
-        card.innerHTML = `
-          <div class="flex items-start gap-3.5">
-            <div class="w-10 h-10 rounded-xl bg-gold/20 text-gold flex items-center justify-center shrink-0 mt-0.5">
-              <i class="fa-solid fa-music"></i>
-            </div>
-            <div>
-              <span class="text-[11px] font-displaybrand font-bold uppercase tracking-wider text-gold-light">${song.tag}</span>
-              <h4 class="font-serifbrand font-bold text-xl text-white leading-snug">${song.title}</h4>
-              <p class="text-xs text-white/70">${song.artist}</p>
-            </div>
+      grid.innerHTML = filtered.map(song => `
+        <div class="bg-white/10 hover:bg-white/15 border border-white/15 hover:border-gold/60 rounded-2xl p-5 flex items-center justify-between gap-4 transition-all group">
+          <div class="min-w-0">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/20 text-gold font-displaybrand font-bold text-[11px] uppercase tracking-wider mb-1.5">
+              ${song.tag}
+            </span>
+            <h3 class="font-serifbrand font-bold text-xl text-white truncate">${song.title}</h3>
+            <p class="text-xs text-white/70 truncate mt-0.5">${song.artist}</p>
           </div>
-          <button type="button" onclick="addSongToQuote('${song.title.replace(/'/g, "\\'")}')" title="Incluir en mi cotización" class="p-3 rounded-xl bg-white/10 hover:bg-gold hover:text-cobalt-dark text-gold transition-colors shrink-0">
-            <i class="fa-solid fa-plus"></i>
+          <button type="button" onclick="addSongToQuote('${song.title.replace(/'/g, "\\'")}')" aria-label="Añadir ${song.title} a la reserva" class="shrink-0 w-11 h-11 rounded-xl bg-gold/20 hover:bg-gold text-gold hover:text-cobalt-dark flex items-center justify-center transition-colors" title="Añadir canción a mi solicitud">
+            <i class="fa-solid fa-plus text-base"></i>
           </button>
-        `;
-        grid.appendChild(card);
-      });
+        </div>
+      `).join('');
     }
 
-    // 3. Seleccionar paquete desde las tarjetas de precios
+    // 3. Seleccionar paquete desde las tarjetas de precios y abrir ventana lateral
     window.selectPackage = function(pkgName) {
       const select = document.getElementById('packageSelect');
       for (let i = 0; i < select.options.length; i++) {
@@ -961,11 +1053,40 @@
         }
       }
       updatePreview();
-      document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
-      showToast('Paquete seleccionado en el cotizador');
+      openQuoteDrawer();
+      showToast('Paquete seleccionado');
     };
 
-    // Agregar canción sugerida al campo de dedicatoria/notas
+    // Control de apertura y cierre del panel lateral derecho (Reserva Rápida)
+    window.openQuoteDrawer = function() {
+      const overlay = document.getElementById('cotizador-overlay');
+      const backdrop = document.getElementById('cotizador-backdrop');
+      const drawer = document.getElementById('cotizador');
+      if (!overlay || !drawer) return;
+
+      overlay.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      requestAnimationFrame(() => {
+        backdrop.classList.remove('opacity-0');
+        drawer.classList.remove('translate-x-full');
+      });
+    };
+
+    window.closeQuoteDrawer = function() {
+      const overlay = document.getElementById('cotizador-overlay');
+      const backdrop = document.getElementById('cotizador-backdrop');
+      const drawer = document.getElementById('cotizador');
+      if (!overlay || !drawer) return;
+
+      backdrop.classList.add('opacity-0');
+      drawer.classList.add('translate-x-full');
+      document.body.classList.remove('overflow-hidden');
+      setTimeout(() => {
+        overlay.classList.add('hidden');
+      }, 300);
+    };
+
+    // Agregar canción sugerida al campo de dedicatoria/notas sin desplazar la pantalla
     window.addSongToQuote = function(songTitle) {
       const textarea = document.getElementById('dedicationText');
       const current = textarea.value.trim();
@@ -974,7 +1095,6 @@
         textarea.value = current ? `${current} ${note}` : note;
       }
       updatePreview();
-      document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
       showToast(`"${songTitle}" añadida a tu solicitud`);
     };
 
@@ -986,29 +1106,28 @@
       const pkg = document.getElementById('packageSelect').value;
       const dateVal = document.getElementById('eventDate').value;
       const timeSlot = document.getElementById('timeSlot').value;
-      const musicStyle = document.getElementById('musicStyle').value;
       const dedication = document.getElementById('dedicationText').value.trim();
 
       const formattedDate = dateVal ? dateVal : 'Por confirmar';
 
       let message = `¡Hola Mariachi Fest Tocache! 🎺✨\n`;
-      message += `Soy *${clientName}* y quisiera consultar disponibilidad para sorprender a *${honoreeName}*:\n\n`;
-      message += `• *Celebración:* ${eventType}\n`;
+      message += `Soy *${clientName}* y quiero consultar disponibilidad para sorprender a *${honoreeName}*:\n\n`;
       message += `• *Paquete:* ${pkg}\n`;
-      message += `• *Fecha:* ${formattedDate}\n`;
-      message += `• *Horario:* ${timeSlot}\n`;
-      message += `• *Repertorio:* ${musicStyle}\n`;
+      message += `• *Motivo:* ${eventType}\n`;
+      message += `• *Fecha:* ${formattedDate} (${timeSlot})\n`;
       if (dedication) {
-        message += `• *Detalle / Dedicatoria:* ${dedication}\n`;
+        message += `• *Dedicatoria / Canciones:* ${dedication}\n`;
       }
-      message += `\nQuedo atento(a) para coordinar los detalles y el adelanto del 50%. ¡Gracias! ❤️`;
+      message += `\n¡Quedo atento(a) para coordinar! ❤️`;
 
       return message;
     }
 
     function updatePreview() {
       const previewEl = document.getElementById('whatsapp-preview');
-      previewEl.textContent = buildWhatsAppMessage();
+      if (previewEl) {
+        previewEl.textContent = buildWhatsAppMessage();
+      }
     }
 
     // Inicialización al cargar DOM
@@ -1034,10 +1153,13 @@
         });
       });
 
-      // Listeners para actualizar vista previa del cotizador
-      ['clientName', 'honoreeName', 'eventType', 'packageSelect', 'eventDate', 'timeSlot', 'musicStyle', 'dedicationText'].forEach(id => {
-        document.getElementById(id).addEventListener('input', updatePreview);
-        document.getElementById(id).addEventListener('change', updatePreview);
+      // Listeners para actualizar resumen del cotizador
+      ['clientName', 'honoreeName', 'eventType', 'packageSelect', 'eventDate', 'timeSlot', 'dedicationText'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('input', updatePreview);
+          el.addEventListener('change', updatePreview);
+        }
       });
 
       // Botón de inspiración para dedicatoria
@@ -1085,9 +1207,18 @@
         link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
       });
 
+      // Eventos de cierre del panel lateral derecho (botón X, clic fuera y tecla Escape)
+      const closeDrawerBtn = document.getElementById('close-drawer-btn');
+      const drawerBackdrop = document.getElementById('cotizador-backdrop');
+      if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeQuoteDrawer);
+      if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeQuoteDrawer);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeQuoteDrawer();
+      });
+
       // Resaltado activo en navegación (al hacer clic y al hacer scroll)
       const navLinks = document.querySelectorAll('.nav-link[data-section]');
-      const trackedSections = ['experiencia', 'paquetes', 'repertorio', 'proceso', 'cotizador']
+      const trackedSections = ['experiencia', 'paquetes', 'repertorio', 'presentaciones', 'proceso']
         .map(id => document.getElementById(id))
         .filter(Boolean);
 
@@ -1133,6 +1264,82 @@
 
       window.addEventListener('scroll', updateActiveSectionOnScroll, { passive: true });
       updateActiveSectionOnScroll();
+
+      // Lógica del Carrusel de Nuestras Presentaciones (flechas, indicadores, teclado y gestos táctiles)
+      const track = document.getElementById('carousel-track');
+      const slides = document.querySelectorAll('.carousel-slide');
+      const dots = document.querySelectorAll('.carousel-dot');
+      const prevBtn = document.getElementById('carousel-prev');
+      const nextBtn = document.getElementById('carousel-next');
+      const viewport = document.getElementById('carousel-viewport');
+      let currentSlide = 0;
+      let autoPlayTimer;
+
+      function goToSlide(index) {
+        if (!track || slides.length === 0) return;
+        currentSlide = (index + slides.length) % slides.length;
+        track.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+        dots.forEach((dot, idx) => {
+          const isActive = idx === currentSlide;
+          dot.classList.toggle('w-8', isActive);
+          dot.classList.toggle('bg-cobalt', isActive);
+          dot.classList.toggle('w-3', !isActive);
+          dot.classList.toggle('bg-slate-300', !isActive);
+        });
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        autoPlayTimer = setInterval(() => {
+          goToSlide(currentSlide + 1);
+        }, 5500);
+      }
+
+      function stopAutoPlay() {
+        if (autoPlayTimer) clearInterval(autoPlayTimer);
+      }
+
+      if (prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', () => {
+          goToSlide(currentSlide - 1);
+          startAutoPlay();
+        });
+        nextBtn.addEventListener('click', () => {
+          goToSlide(currentSlide + 1);
+          startAutoPlay();
+        });
+      }
+
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+          goToSlide(Number(dot.dataset.slide));
+          startAutoPlay();
+        });
+      });
+
+      if (viewport) {
+        viewport.addEventListener('mouseenter', stopAutoPlay);
+        viewport.addEventListener('mouseleave', startAutoPlay);
+
+        // Soporte táctil (deslizar en móvil)
+        let touchStartX = 0;
+        viewport.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+          stopAutoPlay();
+        }, { passive: true });
+
+        viewport.addEventListener('touchend', (e) => {
+          const touchEndX = e.changedTouches[0].screenX;
+          const diff = touchStartX - touchEndX;
+          if (Math.abs(diff) > 40) {
+            goToSlide(diff > 0 ? currentSlide + 1 : currentSlide - 1);
+          }
+          startAutoPlay();
+        }, { passive: true });
+      }
+
+      startAutoPlay();
 
       // Vista previa inicial
       updatePreview();
